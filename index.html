@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Lulu Wang’s interactive analytics portfolio. Explore the trade-offs in matching customer records, financing a new system and setting a price.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'self';style-src 'self' 'unsafe-inline';img-src 'self' data:;connect-src 'none';form-action 'none';base-uri 'none';object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Lulu Wang · Strategy & Analytics</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<script src="models.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#work" data-en="Skip to models" data-zh="跳到模型">Skip to models</a>
+<header class="page">
+ <a class="mark" href="#top" aria-label="Lulu Wang">LW<span aria-hidden="true"><svg viewBox="0 0 20 20" width="19" height="19"><path stroke="currentColor" stroke-width="2.5" d="M10 0V20M0 10H20M3 3L17 17M3 17L17 3"/></svg></span></a>
+ <nav>
+  <a href="#work" data-en="Work" data-zh="作品">Work</a>
+  <a href="#about" data-en="About" data-zh="关于我">About</a>
+  <button id="lang" aria-label="切换到中文">中文</button>
+  <a href="https://github.com/ZhangguangluWang" rel="noopener" class="github">GitHub <span aria-hidden="true">↗</span></a>
+ </nav>
+</header>
+<main class="page">
+ <section class="hero">
+  <div>
+   <p class="eyebrow" data-en="Strategy & analytics" data-zh="商业策略与数据分析">Strategy &amp; analytics</p>
+   <h1>Lulu Wang<span>.</span></h1>
+   <p class="intro" data-en="I build models to test business decisions. Try changing a matching rule, an investment assumption or a price." data-zh="我把业务决策做成可以动手验证的模型。调一调匹配门槛、投资假设或价格，看看结论会怎样变化。">I build models to test business decisions. Try changing a matching rule, an investment assumption or a price.</p>
+  </div>
+  <svg class="cover" viewBox="0 0 470 240" aria-hidden="true" id="cover"></svg>
+ </section>
+ <section id="work" aria-labelledby="worktitle">
+  <div class="row worktitle">
+   <h2 id="worktitle" data-en="Interactive cases" data-zh="交互案例">Interactive cases</h2>
+   <span class="label" data-en="All examples use synthetic data" data-zh="全部采用虚构数据">All examples use synthetic data</span>
+  </div>
+  <div id="navigation" class="switcher">
+   <a id="matching" href="#matching">
+    <svg viewBox="0 0 48 40" aria-hidden="true"><circle cx="17" cy="20" r="14"/><circle cx="31" cy="20" r="14"/><path d="M24 8q-14 12 0 24q14-12 0-24" fill="currentColor"/></svg>
+    <span data-en="Customer matching" data-zh="客户匹配与复核">Customer matching</span><small>01</small>
+   </a>
+   <a id="investment" href="#investment">
+    <svg viewBox="0 0 48 40" aria-hidden="true"><path d="M4 33h40M6 30v-4M12 30V19M18 30V11M24 30V6M30 30V11M36 30V19M42 30v-4" stroke-width="3.2"/></svg>
+    <span data-en="Investment risk" data-zh="投资收益与风险">Investment risk</span><small>02</small>
+   </a>
+   <a id="pricing" href="#pricing">
+    <svg viewBox="0 0 48 40" aria-hidden="true"><path d="M4 33Q22-12 44 27M5 10l39 22"/><circle cx="15" cy="16" r="3.4" fill="currentColor"/><circle cx="26" cy="9" r="3" fill="currentColor"/></svg>
+    <span data-en="Pricing strategy" data-zh="定价与利润">Pricing strategy</span><small>03</small>
+   </a>
+  </div>
+  <article id="case" aria-labelledby="question">
+   <section class="assumptions">
+    <h3 id="question"></h3>
+    <p id="context"></p>
+    <div class="row field-head">
+     <strong data-en="Assumptions" data-zh="假设条件">Assumptions</strong>
+     <button type="button" id="reset" data-en="Reset ↺" data-zh="重置 ↺">Reset ↺</button>
+    </div>
+    <div id="fields"></div>
+    <button type="button" id="try"></button>
+   </section>
+   <section class="results">
+    <div id="metrics" aria-live="polite" aria-atomic="true"></div>
+    <figure>
+     <div id="graphic"></div>
+     <figcaption id="legend"></figcaption>
+    </figure>
+    <p id="reading"></p>
+   </section>
+   <details id="deep">
+    <summary data-en="Method, checks & limits" data-zh="方法、验证和适用范围">Method, checks &amp; limits</summary>
+    <div id="method"></div>
+   </details>
+  </article>
+ </section>
+ <section id="about">
+  <h2 data-en="About me" data-zh="关于我">About me</h2>
+  <div>
+   <p data-en="I’m Zhangguanglu (Lulu) Wang. My background is in transaction advisory and growth strategy. I use Python and SQL to test assumptions and explain how a decision changes when the inputs move." data-zh="我是 Zhangguanglu（Lulu）Wang。我有交易咨询和增长策略经验，常用 Python 和 SQL 验证假设，解释不同输入如何改变决策。">I’m Zhangguanglu (Lulu) Wang. My background is in transaction advisory and growth strategy. I use Python and SQL to test assumptions and explain how a decision changes when the inputs move.</p>
+   <p class="scope" data-en="These are educational examples with AI-assisted implementation and synthetic inputs. The figures illustrate model behavior and make no claims about business outcomes. All calculations run in your browser." data-zh="网页案例采用虚构数据，代码由 AI 辅助实现。数字仅说明模型行为，不代表真实业务结果。所有计算均在浏览器内完成。">These are educational examples with AI-assisted implementation and synthetic inputs. The figures illustrate model behavior and make no claims about business outcomes. All calculations run in your browser.</p>
+  </div>
+ </section>
+ <noscript>Please enable JavaScript to explore these interactive models. 请启用 JavaScript 试算。</noscript>
+</main>
+<footer class="page row"><span>© Lulu Wang</span><a href="#top" data-en="Back to top ↑" data-zh="回到顶部 ↑">Back to top ↑</a></footer>
+</body>
+</html>
